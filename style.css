@@ -1,0 +1,8 @@
+/* simple dark theme tweaks for Streamlit (injected via st.markdown) */
+body {
+  background-color: #0f1724;
+  color: #e6eef8;
+}
+.main > div {
+  background-color: transparent;
+}
